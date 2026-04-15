@@ -1,0 +1,10 @@
+Correos válidos:
+- lauralopez36@ateneo.com
+- nereasanchez17@ateneo.com
+- albaperez90@ateneo.com
+- marionuñez28@ateneo.com
+- pepecarrasco51@ateneo.com
+
+Correos inválidos:
+- lolalopez@ateneo
+- juan.com
